@@ -283,7 +283,8 @@ body.menu-open .top { color: var(--ink); }
 .rc--feat p { font-size: clamp(1.32rem, 1.9vw, 1.62rem); line-height: 1.42; }
 .rc--feat footer { border-color: rgba(246, 240, 232, .18); }
 .rc--feat footer span { color: rgba(246, 240, 232, .72); }
-.rev__foot { margin-top: 28px; }
+.rev__note { margin-top: 20px; font-size: .9rem; color: var(--muted); }
+.rev__foot { margin-top: 16px; }
 
 /* ---------- dúvidas */
 .faq__list { display: grid; gap: 10px; }
